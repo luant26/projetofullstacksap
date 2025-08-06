@@ -40,7 +40,7 @@ DB_USER=seu_usuario
 DB_PASSWORD=sua_senha
 DB_HOST=localhost
 DB_PORT=5432
-DB_DATABASE=sap_test
+DB_DATABASE=seu_database
 
 Inicie o servidor:
 
