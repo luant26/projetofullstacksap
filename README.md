@@ -35,12 +35,11 @@ npm install
 
 Crie um arquivo na raiz da pasta backend .env com o seguinte conteúdo:
 
-PORT=5000
-DB_USER=seu_usuario
-DB_PASSWORD=sua_senha
 DB_HOST=localhost
 DB_PORT=5432
-DB_DATABASE=seu_database
+DB_USER=seu_usuario
+DB_PASSWORD="sua_senha"
+DB_NAME=seu_database
 
 Inicie o servidor:
 
