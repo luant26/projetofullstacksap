@@ -1,0 +1,161 @@
+/* Container principal */
+.table-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header fixo e espaçado */
+.header-wrapper {
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Área da tabela */
+.table-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  overflow-x: auto;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+}
+
+/* Estilização da tabela */
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* Cabeçalho */
+.custom-table th {
+  background-color: #f0f4f8;
+  color: #374151;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 14px 20px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+/* Células */
+.custom-table td {
+  color: #4b5563;
+  font-size: 15px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.custom-table tr:hover {
+  background-color: #f9fafb;
+}
+
+/* Botões da tabela */
+.edit-button,
+.delete-button,
+.save-button {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Botão editar */
+.edit-button {
+  background-color: #007bff;
+  color: #ffffff;
+  margin-right: 8px;
+}
+
+.edit-button:hover {
+  background-color: #0056b3;
+}
+
+/* Botão deletar */
+.delete-button {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+.delete-button:hover {
+  background-color: #dc2626;
+}
+
+/* Botão salvar */
+.save-button {
+  background-color: #22c55e;
+  color: #ffffff;
+}
+
+.save-button:hover {
+  background-color: #15803d;
+}
+
+/* Botão voltar */
+.botaoHome {
+  margin-top: 25px;
+}
+
+.back-button {
+  display: inline-block;
+  background-color: #6c757d;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #495057;
+}
+
+/* Campo de busca */
+.search-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 30px 0;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+  outline: none;
+}
+
+.item-counter {
+  margin: 10px 0;
+  padding: 8px 12px;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  color: #495057;
+  border-left: 4px solid #0d6efd;
+}
+
+.item-counter strong {
+  color: #0d6efd;
+  font-weight: 600;
+}
